@@ -845,6 +845,8 @@ Executes a SigNoz Query Builder v5 query.
 
 The MCP server does not run an OTLP log exporter; logs are emitted as JSON to stderr. `OTEL_LOGS_EXPORTER` is therefore not used.
 
+For step-by-step setup of the server's own OpenTelemetry export (SigNoz Cloud or self-hosted, plus verification), see [docs/self-instrumentation.md](docs/self-instrumentation.md).
+
 ## Claude Desktop Extension
 
 ### Building the Bundle
